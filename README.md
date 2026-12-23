@@ -1,6 +1,6 @@
 # Rate limiter demo
 
-The code from the video **How One User Can Take Down a Server** on [One More Request](https://www.youtube.com/@OneMoreRequest).
+The code from the video [I Built a Rate Limiter. Then I Broke It.](https://youtu.be/6P3wtYSXhDE) on [One More Request](https://www.youtube.com/@OneMoreRequest).
 
 It is a small simulation. It sends no real network traffic, so it is safe to run.
 
